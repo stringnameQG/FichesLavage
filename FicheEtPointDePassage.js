@@ -530,7 +530,7 @@ const FicheData = {
         {nom: "SAINT-MOLF 1038", latitude: "47.391159", longitude: "-2.425747" },
         {nom: "SAINT-MOLF 1340", latitude: "47.389307", longitude: "-2.431549" },
         {nom: "SAINT-MOLF 1330", latitude: "47.3892", longitude: "-2.4317" },
-        {nom: "SAINT MOLF 1179", latitude: "47.393562", longitude: "-2.428236" },
+        {nom: "SAINT MOLF 1179", latitude: "47.39268", longitude: "-2.4264416" },
         {nom: "MESQUER 1519", latitude: "47.396393", longitude: "-2.454243" },
         {nom: "MESQUER 1470", latitude: "47.394772", longitude: "-2.465742" },
         {nom: "MESQUER 1518", latitude: "47.396736", longitude: "-2.454929" },
