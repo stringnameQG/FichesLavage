@@ -565,6 +565,7 @@ const FicheData = {
         {nom: "PONTCHATEAU 1508", latitude: "47.437091", longitude: "-2.104041" },
         {nom: "CROSSAC 1583", latitude: "47.41481", longitude: "-2.168729" },
         {nom: "CROSSAC 2059", latitude: "47.421747", longitude: "-2.151427" },
+        {nom: "SAINTE-REINE-DE-BRETAGNE 2152", latitude: "47.4434533", longitude: "-2.19229" },
         {nom: "PONTCHATEAU 1521", latitude: "47.451982", longitude: "-2.085118" },
         {nom: "PONTCHATEAU 2215", latitude: "47.452011", longitude: "-2.084742" },
         {nom: "PONTCHATEAU 1172", latitude: "47.45948", longitude: "-2.077446" },
