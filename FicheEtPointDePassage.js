@@ -1982,7 +1982,7 @@ const FicheData = {
         {nom: "PONT-SAINT-MARTIN 11", latitude: "47.127424", longitude: "-1.581126" },
         {nom: "PONT-SAINT-MARTIN 10", latitude: "47.12759", longitude: "-1.580979" },
 
-        // TOURNEE 3 SECTEUR 1
+      
         {nom: "LA CHEVROLIERE 123", latitude: "47.100802", longitude: "-1.602134" },
         {nom: "LA CHEVROLIERE 183", latitude: "47.094657", longitude: "-1.611823" },
         {nom: "LA CHEVROLIERE 68", latitude: "47.089804", longitude: "-1.610874" },
